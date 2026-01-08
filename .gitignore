@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.env
+execution_log.txt
+dry_run_output.jsonl
+*.jsonl
+*.log
+.DS_Store
+collection_counts.md
